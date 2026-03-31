@@ -1,0 +1,12 @@
+[Unit]
+Description=Run VPN autopilot known sync every 20 minutes
+
+[Timer]
+OnBootSec=7min
+OnUnitActiveSec=20min
+Persistent=true
+RandomizedDelaySec=3min
+FixedRandomDelay=true
+
+[Install]
+WantedBy=timers.target

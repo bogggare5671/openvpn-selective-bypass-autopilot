@@ -1,0 +1,12 @@
+[Unit]
+Description=Run VPN autopilot housekeeping daily
+
+[Timer]
+OnBootSec=15min
+OnUnitActiveSec=24h
+Persistent=true
+RandomizedDelaySec=10min
+FixedRandomDelay=true
+
+[Install]
+WantedBy=timers.target

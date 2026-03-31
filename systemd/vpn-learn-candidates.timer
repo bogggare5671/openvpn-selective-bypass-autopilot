@@ -1,0 +1,12 @@
+[Unit]
+Description=Run VPN autopilot candidate learning every 45 minutes
+
+[Timer]
+OnBootSec=11min
+OnUnitActiveSec=45min
+Persistent=true
+RandomizedDelaySec=5min
+FixedRandomDelay=true
+
+[Install]
+WantedBy=timers.target

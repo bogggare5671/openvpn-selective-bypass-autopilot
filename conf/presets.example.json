@@ -1,0 +1,30 @@
+{
+  "phone_basic": {
+    "name": "Phone basic",
+    "categories": ["gos_basic", "banks_basic", "yandex"]
+  },
+  "phone_full": {
+    "name": "Phone full",
+    "categories": ["gos_basic", "banks_basic", "yandex", "social_basic", "transport_basic"]
+  },
+  "pc_basic": {
+    "name": "PC basic",
+    "categories": ["gos_basic", "banks_basic", "yandex", "social_basic", "marketplaces_basic", "transport_basic"]
+  },
+  "pc_full": {
+    "name": "PC full",
+    "categories": [
+      "gos_basic",
+      "banks_basic",
+      "yandex",
+      "social_basic",
+      "marketplaces_basic",
+      "transport_basic",
+      "media_extended",
+      "retail_extended",
+      "telecom_extended",
+      "transport_extended",
+      "finance_extended"
+    ]
+  }
+}

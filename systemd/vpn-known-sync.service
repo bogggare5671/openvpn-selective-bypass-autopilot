@@ -1,0 +1,10 @@
+[Unit]
+Description=VPN autopilot known domains sync
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/openvpn-selective-bypass-autopilot/bin/run-known-sync.sh
+User=root
+Group=root

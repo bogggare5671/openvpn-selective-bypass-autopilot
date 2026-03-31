@@ -1,0 +1,10 @@
+[Unit]
+Description=VPN autopilot learn candidate domains
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/openvpn-selective-bypass-autopilot/bin/run-learn-candidates.sh
+User=root
+Group=root

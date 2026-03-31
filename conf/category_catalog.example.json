@@ -1,0 +1,79 @@
+{
+  "gos_basic": {
+    "name": "Government basic",
+    "group": "gos",
+    "domains": ["gosuslugi.ru", "nalog.gov.ru"],
+    "manual_ips": ["37.220.164.100", "213.59.253.7", "213.59.254.7"],
+    "ips": ["37.220.164.100", "213.59.253.7", "213.59.254.7"]
+  },
+  "banks_basic": {
+    "name": "Banks and payments",
+    "group": "finance",
+    "domains": ["sbp.nspk.ru", "alfabank.ru", "vtb.ru"],
+    "manual_ips": ["194.190.0.23", "217.12.104.100", "195.242.82.13"],
+    "ips": ["194.190.0.23", "217.12.104.100", "195.242.82.13"]
+  },
+  "yandex": {
+    "name": "Yandex services",
+    "group": "yandex",
+    "domains": ["yandex.ru", "ya.ru", "music.yandex.ru"],
+    "manual_ips": ["5.255.255.77", "77.88.44.55", "213.180.204.186"],
+    "ips": ["5.255.255.77", "77.88.44.55", "213.180.204.186"]
+  },
+  "social_basic": {
+    "name": "Social and communication",
+    "group": "social",
+    "domains": ["vk.com", "ok.ru", "mail.ru"],
+    "manual_ips": ["87.240.129.133", "95.163.61.73", "90.156.232.4"],
+    "ips": ["87.240.129.133", "95.163.61.73", "90.156.232.4"]
+  },
+  "marketplaces_basic": {
+    "name": "Marketplaces basic",
+    "group": "retail",
+    "domains": ["ozon.ru", "wildberries.ru"],
+    "manual_ips": ["185.73.193.68", "185.62.202.2"],
+    "ips": ["185.73.193.68", "185.62.202.2"]
+  },
+  "transport_basic": {
+    "name": "Transport and maps",
+    "group": "transport",
+    "domains": ["2gis.ru", "rzd.ru", "aeroflot.ru"],
+    "manual_ips": ["91.236.51.50", "212.164.138.120", "195.209.66.33"],
+    "ips": ["91.236.51.50", "212.164.138.120", "195.209.66.33"]
+  },
+  "media_extended": {
+    "name": "Media extended",
+    "group": "media",
+    "domains": ["kinopoisk.ru", "rutube.ru", "rbc.ru"],
+    "manual_ips": ["213.180.199.9", "109.238.90.239", "178.248.236.77"],
+    "ips": ["213.180.199.9", "109.238.90.239", "178.248.236.77"]
+  },
+  "retail_extended": {
+    "name": "Retail extended",
+    "group": "retail",
+    "domains": ["magnit.ru", "samokat.ru", "cdek.ru"],
+    "manual_ips": ["178.248.238.72", "109.238.88.243", "155.212.234.126"],
+    "ips": ["178.248.238.72", "109.238.88.243", "155.212.234.126"]
+  },
+  "telecom_extended": {
+    "name": "Telecom extended",
+    "group": "telecom",
+    "domains": ["beeline.ru", "megafon.ru", "mts.ru"],
+    "manual_ips": ["217.118.87.98", "178.177.13.149", "178.248.238.27"],
+    "ips": ["217.118.87.98", "178.177.13.149", "178.248.238.27"]
+  },
+  "transport_extended": {
+    "name": "Transport extended",
+    "group": "transport",
+    "domains": ["pobeda.aero", "tutu.ru", "citydrive.ru"],
+    "manual_ips": ["194.190.0.152", "178.248.234.61", "178.248.239.67"],
+    "ips": ["194.190.0.152", "178.248.234.61", "178.248.239.67"]
+  },
+  "finance_extended": {
+    "name": "Finance extended",
+    "group": "finance",
+    "domains": ["domclick.ru"],
+    "manual_ips": ["178.248.234.210"],
+    "ips": ["178.248.234.210"]
+  }
+}
